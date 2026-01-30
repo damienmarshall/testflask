@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Hello, Flask!</h1>
+        <p>Welcome to your new web application.</p>
+
+        <div class="translation-box">
+            <input type="text" id="englishInput" placeholder="Enter English text (e.g. 'Hello')">
+            <button id="translateBtn">Translate to Irish sucka!</button>
+            <div id="translationResult"></div>
+        </div>
+
+        <div class="scene">
+            <div class="cube">
+                <div class="cube__face cube__face--front">aghaidh</div>
+                <div class="cube__face cube__face--back">cúl</div>
+                <div class="cube__face cube__face--right">deas</div>
+                <div class="cube__face cube__face--left">clé</div>
+                <div class="cube__face cube__face--top">barr</div>
+                <div class="cube__face cube__face--bottom">bun</div>
+                <div class="ball"></div>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
